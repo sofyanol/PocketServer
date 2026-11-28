@@ -1,0 +1,6 @@
+{
+  "subsource_api_key": "YOUR_SUBSOURCE_API_KEY_HERE",
+  "target_arabic_subs": 3,
+  "jellyfin_url": "http://127.0.0.1:8096",
+  "jellyfin_api_key": "YOUR_JELLYFIN_API_KEY_HERE"
+}

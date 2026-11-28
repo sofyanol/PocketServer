@@ -1,0 +1,27 @@
+# Local environment & credentials
+.env
+config.json
+*.mxtsessions
+
+# Local personal folders / legacy working directories (if present locally)
+الادوات/
+مدير_الافلام/
+قاموس_القدرات/
+
+# Third-party binaries (download separately)
+client/scrcpy/bin/
+client/media-manager/adb/
+*.exe
+*.dll
+
+# Python & logs
+__pycache__/
+*.py[cod]
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
