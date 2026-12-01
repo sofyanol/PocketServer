@@ -169,3 +169,19 @@ PocketServer/
 ## 📄 License
 
 Distributed under the **MIT License**. See [LICENSE](LICENSE) for more information.
+
+---
+
+## ☕ Support the Project
+
+If this project helps you, please consider supporting its ongoing development and maintenance!
+
+<div align="center">
+
+[![Donate with PayPal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/ncp/payment/HZXA4F94TEA2A)
+
+[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/ncp/payment/HZXA4F94TEA2A)
+
+*Your contributions help keep this project 100% free, privacy-first, and ad-free.*
+
+</div>
